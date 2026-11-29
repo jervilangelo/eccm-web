@@ -240,6 +240,9 @@ nav .sub a{font-size:.9rem}
 .day .tm{font-weight:600;white-space:nowrap}
 .tune{background:var(--ink);color:#f5efe0}
 .tune h2{color:var(--gold)}.tune .intro{color:#cfc5ab}
+.sermon{display:grid;gap:1.5rem;align-items:center}
+.sermon iframe{display:block;border:0;border-radius:12px}
+.tune :focus-visible{outline-color:var(--gold)}
 .tune-grid{display:grid;margin-top:2rem;border-top:1px solid rgba(241,186,67,.4)}
 .tune-grid a{display:block;padding:1.6rem 0;text-decoration:none;border-bottom:1px solid rgba(241,186,67,.25)}
 .tune .lbl{display:block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--gold)}
@@ -247,7 +250,12 @@ nav .sub a{font-size:.9rem}
 .tune .d{display:block;margin-bottom:1rem;color:#cfc5ab}
 .tune .go2{font-weight:600;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:5px}
 .tune-grid a:hover strong{color:var(--gold)}
-@media(min-width:760px){.tune-grid{grid-template-columns:repeat(3,1fr)}.tune-grid a{padding:1.8rem 1.8rem 1.8rem 0;border-bottom:0}.tune-grid a+a{padding-left:1.8rem;border-left:1px solid rgba(241,186,67,.25)}}
+@media(min-width:760px){
+  .sermon{grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:2rem}
+  .tune-grid{grid-template-columns:repeat(2,1fr)}
+  .tune-grid a{padding:1.8rem 1.8rem 1.8rem 0;border-bottom:0}
+  .tune-grid a+a{padding-left:1.8rem;border-left:1px solid rgba(241,186,67,.25)}
+}
 
 /* v13: Ministries page (photo slideshows + editorial rows) */
 .mn-list{display:grid;gap:0}
